@@ -65,6 +65,7 @@ class Footer extends HTMLElement {
             </article>
             <article class="attributions">
               <p>Attributions:</p>
+              <p>Christmas Afternoon Tea photo by <a href="https://unsplash.com/@anniespratt?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Annie Spratt</a> on <a href="https://unsplash.com/photos/christmas-tree-decors-KbaOHcM-N5Q?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></p>
               <p>Main pub photo by <a href="https://unsplash.com/@michaelcummins?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Michael Cummins</a> on <a href="https://unsplash.com/@michaelcummins?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
               </p>
               <p>Pub section photo by <a href="https://unsplash.com/@matteosteger?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matteo Steger</a> on <a href="https://unsplash.com/@matteosteger?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
